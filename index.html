@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Design System — Temporary CTO & Architetto IT</title>
+<meta name="description" content="Design system per il sito personale di un temporary CTO e architetto IT: principi, colori, tipografia, componenti e tono di voce.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">Design System v1.2</div>
+  <h1>Autorevole, concreto, <span class="mark">senza rumore.</span></h1>
+  <p class="lead">Linee guida visive e di linguaggio per il sito di un Temporary CTO e Architetto IT. Sfondo bianco, navy per la struttura, arancione solo per le azioni.</p>
+</header>
+
+<section>
+  <h2>1. Principi</h2>
+  <p class="sub">Chi ti contatta è un founder o un board sotto pressione. Il design deve trasmettere calma e competenza.</p>
+  <div class="grid g3">
+    <div class="card"><h3>Prove, non promesse</h3><p>Numeri, sistemi consegnati, team guidati. Ogni claim ha un dato accanto.</p></div>
+    <div class="card"><h3>Chiarezza tecnica</h3><p>Linguaggio da manager, precisione da architetto. Niente buzzword vuote.</p></div>
+    <div class="card"><h3>Un solo passo successivo</h3><p>Ogni pagina porta a una sola azione: prenotare una call di 30 minuti.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>2. Colori</h2>
+  <p class="sub">Regola 60/30/10: bianco e grigio chiaro per gli sfondi, Squid Ink e navy per testo e navigazione, arancione per le azioni.</p>
+  <div style="display:flex;height:20px;border-radius:99px;overflow:hidden;border:1px solid var(--line);margin-bottom:20px" aria-hidden="true">
+    <span style="flex:60;background:var(--bg)"></span><span style="flex:30;background:var(--ink)"></span><span style="flex:10;background:var(--accent)"></span>
+  </div>
+  <div class="grid g3">
+    <div class="sw"><i style="background:var(--bg);border-bottom:1px solid var(--line)"></i><div><b>Sfondo principale · 60%</b>--bg<br><span>#FFFFFF</span></div></div>
+    <div class="sw"><i style="background:var(--surface)"></i><div><b>Sfondo secondario · card</b>--surface<br><span>#F3F4F6</span></div></div>
+    <div class="sw"><i style="background:var(--ink)"></i><div><b>Testo principale · 30%</b>--ink (Squid Ink)<br><span>#131921</span></div></div>
+    <div class="sw"><i style="background:var(--nav)"></i><div><b>Header · navigazione · footer</b>--nav<br><span>#232F3E</span></div></div>
+    <div class="sw"><i style="background:var(--accent)"></i><div><b>Accento · CTA · 10%</b>--accent<br><span>#FF9900</span></div></div>
+    <div class="sw"><i style="background:var(--accent-dark)"></i><div><b>Accento secondario · hover</b>--accent-dark<br><span>#E47911</span></div></div>
+  </div>
+  <p class="spec" style="margin-top:16px">Sui pulsanti arancioni il testo è sempre Squid Ink #131921, mai bianco: più leggibile. Arancione e ambra non si usano come colore del testo su bianco (contrasto basso): solo come sfondo, sottolineatura o marcatore. Il testo secondario è Squid Ink al 70%, quindi non aggiunge colori alla palette.</p>
+</section>
+
+<section>
+  <h2>3. Tipografia</h2>
+  <p class="sub">Una sola famiglia sans-serif, Inter: titoli, testo ed etichette si distinguono per peso, dimensione e maiuscolo spaziato.</p>
+  <div class="card scroll">
+    <table>
+      <tr><td class="spec">H1 · Inter 600 · 56/1.15</td><td><h1 style="font-size:40px">Guido la tecnologia, non la burocrazia</h1></td></tr>
+      <tr><td class="spec">H2 · Inter 600 · 28/1.15</td><td><h2>Architetture che scalano con il business</h2></td></tr>
+      <tr><td class="spec">H3 · Inter 600 · 20/1.2</td><td><h3>Interim CTO per 3–12 mesi</h3></td></tr>
+      <tr><td class="spec">Body · Inter 400 · 16/1.6</td><td>Entro 30 giorni mappo debito tecnico, rischi e team, e consegno una roadmap eseguibile.</td></tr>
+      <tr><td class="spec">Label · Inter 500 · 12 maiuscolo, spaziatura 0,12em</td><td><span class="eyebrow">Cloud · Data · Team</span></td></tr>
+    </table>
+  </div>
+  <p class="spec" style="margin-top:16px">Inter è open source (licenza SIL Open Font License 1.1): gratuito anche per uso commerciale e installabile sul tuo sito senza dipendere da servizi esterni. Fallback di sistema: system-ui, Segoe UI, Roboto.</p>
+</section>
+
+<section>
+  <h2>4. Spaziatura e forme</h2>
+  <p class="sub">Scala a base 8 px. Raggi contenuti, bordi sottili, nessuna ombra.</p>
+  <div class="card">
+    <p class="spec">Spazi: 8 · 16 · 24 · 32 · 48 · 72</p>
+    <div class="row">
+      <span class="bar" style="width:8px"></span><span class="bar" style="width:16px"></span><span class="bar" style="width:24px"></span><span class="bar" style="width:32px"></span><span class="bar" style="width:48px"></span><span class="bar" style="width:72px"></span>
+    </div>
+    <p class="spec" style="margin-top:16px">Raggi: 6 px (bottoni) · 12 px (card) · 20 px (bande CTA). Larghezza contenuto: 980 px.</p>
+  </div>
+</section>
+
+<section>
+  <h2>5. Componenti</h2>
+
+  <h3 style="margin:24px 0 12px">Bottoni e badge</h3>
+  <div class="row"><a class="btn" href="#">Prenota una call di 30 min</a><a class="btn ghost" href="#">Vedi i casi</a><span class="badge">Disponibile da gennaio</span><span class="badge">Remoto / on-site</span></div>
+
+  <h3 style="margin:36px 0 12px">Header e footer</h3>
+  <div style="border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden">
+    <header class="site-header">
+      <b style="font-size:18px">Nome Cognome</b>
+      <nav><a href="#">Servizi</a><a href="#">Progetti</a><a href="#" aria-current="page">Chi sono</a><a href="#">Contatti</a></nav>
+      <a class="btn" href="#" style="padding:8px 14px;font-size:14px">Prenota una call</a>
+    </header>
+    <div class="spec" style="padding:28px 20px;background:var(--bg)">Contenuto della pagina su fondo bianco</div>
+    <footer class="site-footer"><span>© 2026 Nome Cognome</span><span>LinkedIn · GitHub · Email</span></footer>
+  </div>
+
+  <h3 style="margin:36px 0 12px">Card servizio</h3>
+  <div class="grid g3">
+    <div class="card"><span class="badge">3–12 mesi</span><h3 style="margin:10px 0 6px">Temporary CTO</h3><p>Guida del team tecnico durante una transizione, una raccolta fondi o un cambio di prodotto.</p><a class="btn ghost" href="#">Scopri di più</a></div>
+    <div class="card"><span class="badge">4–8 settimane</span><h3 style="margin:10px 0 6px">Architettura IT</h3><p>Disegno o revisione di piattaforme cloud, integrazioni e dati, con decisioni documentate.</p><a class="btn ghost" href="#">Scopri di più</a></div>
+    <div class="card"><span class="badge">2 settimane</span><h3 style="margin:10px 0 6px">Tech due diligence</h3><p>Valutazione indipendente di codice, team e rischi per investitori e board.</p><a class="btn ghost" href="#">Scopri di più</a></div>
+  </div>
+
+  <h3 style="margin:36px 0 12px">Metriche di impatto</h3>
+  <div class="grid g4">
+    <div class="card"><div class="metric">15+</div><br><span class="spec">anni di esperienza</span></div>
+    <div class="card"><div class="metric">−40%</div><br><span class="spec">costi cloud</span></div>
+    <div class="card"><div class="metric">25</div><br><span class="spec">ingegneri guidati</span></div>
+    <div class="card"><div class="metric">12</div><br><span class="spec">piattaforme consegnate</span></div>
+  </div>
+
+  <h3 style="margin:36px 0 12px">Timeline esperienza</h3>
+  <div class="card"><ul class="tl">
+    <li><small>2023 — oggi</small><br><b>Interim CTO · Scale-up fintech</b><br>Riorganizzato il team e migrato la piattaforma su architettura event-driven.</li>
+    <li><small>2019 — 2023</small><br><b>Lead Architect · Gruppo retail</b><br>Definita l'architettura dati per 300 punti vendita.</li>
+    <li><small>2014 — 2019</small><br><b>Senior Engineer · Software house</b><br>Sistemi ad alta disponibilità per clienti enterprise.</li>
+  </ul></div>
+
+  <h3 style="margin:36px 0 12px">Banda CTA</h3>
+  <div class="cta"><h3>Hai bisogno di una guida tecnica, adesso?</h3><a class="btn signal">Parliamone in 30 minuti</a></div>
+</section>
+
+<section>
+  <h2>6. Immagini</h2>
+  <p class="sub">Le immagini servono a dare un volto e a dimostrare il lavoro: ritratto del profilo, schermate e diagrammi dei progetti. Qui i riquadri tratteggiati sono segnaposto: al posto del simbolo va la tua foto, con le stesse proporzioni.</p>
+
+  <h3 style="margin:24px 0 12px">Regole</h3>
+  <div class="grid g3">
+    <div class="card"><b>Proporzioni</b><p class="spec" style="margin:6px 0 0">Ritratto 4:5 · Progetto 16:10 · Quadrata 1:1 · Banner 21:9. Sempre ritaglio con riempimento, mai deformate.</p></div>
+    <div class="card"><b>Trattamento</b><p class="spec" style="margin:6px 0 0">Raggio 12 px, bordo grigio sottile, nessuna ombra, nessun filtro colorato. Foto reali e schermate pulite.</p></div>
+    <div class="card"><b>Didascalie e accessibilità</b><p class="spec" style="margin:6px 0 0">Titolo in Ink, dettaglio in Muted. Ogni immagine ha un testo alternativo descrittivo. Peso massimo consigliato: 300 KB (WebP).</p></div>
+  </div>
+
+  <h3 style="margin:36px 0 12px">Foto profilo</h3>
+  <div class="grid g3">
+    <figure class="fig">
+      <div class="ph r-portrait"><svg viewBox="0 0 32 32"><circle cx="16" cy="12" r="5"/><path d="M5 28c1-6 6-9 11-9s10 3 11 9"/></svg></div>
+      <figcaption><b>Nome Cognome</b>Temporary CTO e architetto IT</figcaption>
+    </figure>
+    <div class="card" style="display:flex;gap:16px;align-items:center;grid-column:span 2;flex-wrap:wrap">
+      <div class="ph r-square" style="width:96px;border-radius:50%"><svg viewBox="0 0 32 32"><circle cx="16" cy="12" r="5"/><path d="M5 28c1-6 6-9 11-9s10 3 11 9"/></svg></div>
+      <div style="flex:1;min-width:200px"><b>Variante compatta, tonda</b><p class="spec" style="margin:6px 0 12px">Per la barra di navigazione, la firma e le citazioni. Diametro 96 px nelle pagine, 40 px nell'intestazione.</p><a class="btn ghost" href="#">Chi sono</a></div>
+    </div>
+  </div>
+
+  <h3 style="margin:36px 0 12px">Card progetto con immagine</h3>
+  <div class="grid g3">
+    <div class="proj">
+      <div class="ph r-wide"><span class="tag-signal">In evidenza</span><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="2"/><circle cx="12" cy="13" r="2"/><path d="M4 22l7-6 5 4 4-3 8 6"/></svg></div>
+      <div class="body"><span class="eyebrow">Fintech · 2023</span><h3 style="margin:6px 0">Migrazione a event-driven</h3><p style="margin:0">Piattaforma di pagamenti spostata su architettura a eventi senza fermi di servizio.</p>
+      <div class="tags"><span class="badge">AWS</span><span class="badge">Kafka</span><span class="badge">−40% costi</span></div></div>
+    </div>
+    <div class="proj">
+      <div class="ph r-wide"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="2"/><circle cx="12" cy="13" r="2"/><path d="M4 22l7-6 5 4 4-3 8 6"/></svg></div>
+      <div class="body"><span class="eyebrow">Retail · 2021</span><h3 style="margin:6px 0">Data platform per 300 negozi</h3><p style="margin:0">Architettura dati centralizzata per vendite, magazzino e previsioni.</p>
+      <div class="tags"><span class="badge">GCP</span><span class="badge">BigQuery</span></div></div>
+    </div>
+    <div class="proj">
+      <div class="ph r-wide"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="2"/><circle cx="12" cy="13" r="2"/><path d="M4 22l7-6 5 4 4-3 8 6"/></svg></div>
+      <div class="body"><span class="eyebrow">Due diligence · 2024</span><h3 style="margin:6px 0">Audit tecnico pre-investimento</h3><p style="margin:0">Valutazione di codice, team e rischi in due settimane per un fondo di venture capital.</p>
+      <div class="tags"><span class="badge">Report</span></div></div>
+    </div>
+  </div>
+
+  <h3 style="margin:36px 0 12px">Galleria a mosaico</h3>
+  <p class="sub" style="margin-bottom:12px">Per schermate, diagrammi di architettura, foto di eventi e talk. L'immagine principale occupa il doppio spazio; clic per ingrandire.</p>
+  <div class="mosaic">
+    <div class="ph big"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="2"/><circle cx="12" cy="13" r="2"/><path d="M4 22l7-6 5 4 4-3 8 6"/></svg></div>
+    <div class="ph r-square"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M4 22l7-6 5 4 4-3 8 6"/></svg></div>
+    <div class="ph r-square"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M4 22l7-6 5 4 4-3 8 6"/></svg></div>
+    <div class="ph r-square"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M4 22l7-6 5 4 4-3 8 6"/></svg></div>
+    <div class="ph r-square"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M4 22l7-6 5 4 4-3 8 6"/></svg></div>
+  </div>
+
+  <h3 style="margin:36px 0 12px">Banner con didascalia</h3>
+  <figure class="fig">
+    <div class="ph r-cinema"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M4 22l7-6 5 4 4-3 8 6"/></svg></div>
+    <figcaption><b>Keynote a un evento di settore</b>Milano, 2024 · Tema: architetture che scalano</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>7. Tono di voce</h2>
+  <p class="sub">Prima persona, frasi brevi, verbi concreti, risultati misurabili.</p>
+  <div class="grid g3">
+    <div class="card do"><b>Sì</b><p>«Ho ridotto i costi cloud del 40% in sei mesi.»</p></div>
+    <div class="card dont"><b>No</b><p>«Soluzioni innovative e sinergiche per la trasformazione digitale.»</p></div>
+    <div class="card"><b>Microcopy CTA</b><p>Azione + tempo: «Prenota 30 minuti», non «Contattami».</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>8. Struttura del sito</h2>
+  <div class="card"><p class="spec" style="margin:0">Home (promessa + prove + CTA) → Servizi (3 card) → Progetti (card con immagine, problema, azione, risultato) → Chi sono (foto profilo + timeline) → Contatti (calendario).</p></div>
+</section>
+
+</div>
+</body>
+</html>
