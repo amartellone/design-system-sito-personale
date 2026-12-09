@@ -1,6 +1,6 @@
-# Design System — Temporary CTO & Architetto IT
+# Design System — Personal website
 
-Design system per il sito personale: sintetizza l'esperienza e presenta i servizi di Temporary CTO e architetto IT. HTML e CSS puri, senza build né dipendenze.
+Design system per il sito personale: sintetizza l'esperienza. HTML e CSS puri, senza build né dipendenze.
 
 ## Contenuto
 
