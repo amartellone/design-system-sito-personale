@@ -1,12 +1,4 @@
-<<<<<<< HEAD
-# Design System — Personal website
 
-Design system per il sito personale: sintetizza l'esperienza. HTML e CSS puri, senza build né dipendenze.
-=======
-# Design System — Alessandro Martellone
-
-Design system del sito personale, stile **Contemporary Executive** (versione 2.0): editoriale, sobrio, con tipografia protagonista. HTML e CSS puri, senza build né dipendenze.
->>>>>>> 0e66e55 ("Second version")
 
 ## Contenuto
 
